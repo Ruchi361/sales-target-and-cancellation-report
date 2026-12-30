@@ -1,0 +1,145 @@
+month,channel,product,target_units
+2025-01-01,Marketplace A,Rolled Oats,168
+2025-02-01,Marketplace A,Rolled Oats,164
+2025-03-01,Marketplace A,Rolled Oats,175
+2025-04-01,Marketplace A,Rolled Oats,164
+2025-05-01,Marketplace A,Rolled Oats,176
+2025-06-01,Marketplace A,Rolled Oats,171
+2025-01-01,Marketplace B,Rolled Oats,122
+2025-02-01,Marketplace B,Rolled Oats,117
+2025-03-01,Marketplace B,Rolled Oats,123
+2025-04-01,Marketplace B,Rolled Oats,132
+2025-05-01,Marketplace B,Rolled Oats,128
+2025-06-01,Marketplace B,Rolled Oats,125
+2025-01-01,Own Website,Rolled Oats,71
+2025-02-01,Own Website,Rolled Oats,69
+2025-03-01,Own Website,Rolled Oats,80
+2025-04-01,Own Website,Rolled Oats,72
+2025-05-01,Own Website,Rolled Oats,82
+2025-06-01,Own Website,Rolled Oats,82
+2025-01-01,Marketplace A,Peanut Butter,190
+2025-02-01,Marketplace A,Peanut Butter,164
+2025-03-01,Marketplace A,Peanut Butter,174
+2025-04-01,Marketplace A,Peanut Butter,154
+2025-05-01,Marketplace A,Peanut Butter,174
+2025-06-01,Marketplace A,Peanut Butter,171
+2025-01-01,Marketplace B,Peanut Butter,77
+2025-02-01,Marketplace B,Peanut Butter,68
+2025-03-01,Marketplace B,Peanut Butter,81
+2025-04-01,Marketplace B,Peanut Butter,75
+2025-05-01,Marketplace B,Peanut Butter,84
+2025-06-01,Marketplace B,Peanut Butter,73
+2025-01-01,Own Website,Peanut Butter,51
+2025-02-01,Own Website,Peanut Butter,48
+2025-03-01,Own Website,Peanut Butter,52
+2025-04-01,Own Website,Peanut Butter,54
+2025-05-01,Own Website,Peanut Butter,53
+2025-06-01,Own Website,Peanut Butter,51
+2025-01-01,Marketplace A,Green Tea,172
+2025-02-01,Marketplace A,Green Tea,155
+2025-03-01,Marketplace A,Green Tea,164
+2025-04-01,Marketplace A,Green Tea,143
+2025-05-01,Marketplace A,Green Tea,167
+2025-06-01,Marketplace A,Green Tea,151
+2025-01-01,Marketplace B,Green Tea,109
+2025-02-01,Marketplace B,Green Tea,108
+2025-03-01,Marketplace B,Green Tea,117
+2025-04-01,Marketplace B,Green Tea,112
+2025-05-01,Marketplace B,Green Tea,122
+2025-06-01,Marketplace B,Green Tea,109
+2025-01-01,Own Website,Green Tea,68
+2025-02-01,Own Website,Green Tea,60
+2025-03-01,Own Website,Green Tea,73
+2025-04-01,Own Website,Green Tea,75
+2025-05-01,Own Website,Green Tea,71
+2025-06-01,Own Website,Green Tea,64
+2025-01-01,Marketplace A,Trail Mix,170
+2025-02-01,Marketplace A,Trail Mix,157
+2025-03-01,Marketplace A,Trail Mix,168
+2025-04-01,Marketplace A,Trail Mix,166
+2025-05-01,Marketplace A,Trail Mix,178
+2025-06-01,Marketplace A,Trail Mix,172
+2025-01-01,Marketplace B,Trail Mix,56
+2025-02-01,Marketplace B,Trail Mix,47
+2025-03-01,Marketplace B,Trail Mix,58
+2025-04-01,Marketplace B,Trail Mix,50
+2025-05-01,Marketplace B,Trail Mix,55
+2025-06-01,Marketplace B,Trail Mix,55
+2025-01-01,Own Website,Trail Mix,64
+2025-02-01,Own Website,Trail Mix,62
+2025-03-01,Own Website,Trail Mix,67
+2025-04-01,Own Website,Trail Mix,64
+2025-05-01,Own Website,Trail Mix,67
+2025-06-01,Own Website,Trail Mix,60
+2025-01-01,Marketplace A,Protein Bar,84
+2025-02-01,Marketplace A,Protein Bar,73
+2025-03-01,Marketplace A,Protein Bar,81
+2025-04-01,Marketplace A,Protein Bar,79
+2025-05-01,Marketplace A,Protein Bar,86
+2025-06-01,Marketplace A,Protein Bar,80
+2025-01-01,Marketplace B,Protein Bar,117
+2025-02-01,Marketplace B,Protein Bar,91
+2025-03-01,Marketplace B,Protein Bar,108
+2025-04-01,Marketplace B,Protein Bar,103
+2025-05-01,Marketplace B,Protein Bar,108
+2025-06-01,Marketplace B,Protein Bar,110
+2025-01-01,Own Website,Protein Bar,66
+2025-02-01,Own Website,Protein Bar,59
+2025-03-01,Own Website,Protein Bar,63
+2025-04-01,Own Website,Protein Bar,63
+2025-05-01,Own Website,Protein Bar,55
+2025-06-01,Own Website,Protein Bar,61
+2025-01-01,Marketplace A,Sesame Oil,181
+2025-02-01,Marketplace A,Sesame Oil,171
+2025-03-01,Marketplace A,Sesame Oil,206
+2025-04-01,Marketplace A,Sesame Oil,198
+2025-05-01,Marketplace A,Sesame Oil,190
+2025-06-01,Marketplace A,Sesame Oil,199
+2025-01-01,Marketplace B,Sesame Oil,104
+2025-02-01,Marketplace B,Sesame Oil,94
+2025-03-01,Marketplace B,Sesame Oil,109
+2025-04-01,Marketplace B,Sesame Oil,104
+2025-05-01,Marketplace B,Sesame Oil,104
+2025-06-01,Marketplace B,Sesame Oil,119
+2025-01-01,Own Website,Sesame Oil,58
+2025-02-01,Own Website,Sesame Oil,54
+2025-03-01,Own Website,Sesame Oil,67
+2025-04-01,Own Website,Sesame Oil,63
+2025-05-01,Own Website,Sesame Oil,69
+2025-06-01,Own Website,Sesame Oil,67
+2025-01-01,Marketplace A,Pasta,104
+2025-02-01,Marketplace A,Pasta,96
+2025-03-01,Marketplace A,Pasta,90
+2025-04-01,Marketplace A,Pasta,98
+2025-05-01,Marketplace A,Pasta,91
+2025-06-01,Marketplace A,Pasta,103
+2025-01-01,Marketplace B,Pasta,93
+2025-02-01,Marketplace B,Pasta,77
+2025-03-01,Marketplace B,Pasta,86
+2025-04-01,Marketplace B,Pasta,79
+2025-05-01,Marketplace B,Pasta,83
+2025-06-01,Marketplace B,Pasta,78
+2025-01-01,Own Website,Pasta,73
+2025-02-01,Own Website,Pasta,64
+2025-03-01,Own Website,Pasta,69
+2025-04-01,Own Website,Pasta,69
+2025-05-01,Own Website,Pasta,78
+2025-06-01,Own Website,Pasta,74
+2025-01-01,Marketplace A,Filter Coffee,104
+2025-02-01,Marketplace A,Filter Coffee,86
+2025-03-01,Marketplace A,Filter Coffee,98
+2025-04-01,Marketplace A,Filter Coffee,110
+2025-05-01,Marketplace A,Filter Coffee,109
+2025-06-01,Marketplace A,Filter Coffee,98
+2025-01-01,Marketplace B,Filter Coffee,97
+2025-02-01,Marketplace B,Filter Coffee,84
+2025-03-01,Marketplace B,Filter Coffee,100
+2025-04-01,Marketplace B,Filter Coffee,87
+2025-05-01,Marketplace B,Filter Coffee,103
+2025-06-01,Marketplace B,Filter Coffee,96
+2025-01-01,Own Website,Filter Coffee,35
+2025-02-01,Own Website,Filter Coffee,35
+2025-03-01,Own Website,Filter Coffee,42
+2025-04-01,Own Website,Filter Coffee,40
+2025-05-01,Own Website,Filter Coffee,36
+2025-06-01,Own Website,Filter Coffee,36
